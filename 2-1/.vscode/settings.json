@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/phatt/School/sem5/OSY/home/2-1",
+            "binaryPath": "/home/phatt/School/sem5/OSY/home/2-1/server",
+            "binaryArgs": []
+        }
+    ]
+}
